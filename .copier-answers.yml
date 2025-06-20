@@ -1,0 +1,16 @@
+# Changes here will be overwritten by Copier
+_commit: 4.0.1
+_src_path: https://github.com/DiamondLightSource/python-copier-template.git
+author_email: adedamola.sode@diamond.ac.uk
+author_name: Adedamola Sode
+description: Test package with copier
+distribution_name: my-package
+docker: true
+docs_type: README
+git_platform: github.com
+github_org: adedamola-sode
+package_name: my_package
+pypi: false
+repo_name: my-package
+strict_typing: true
+type_checker: pyright
